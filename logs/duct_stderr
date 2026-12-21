@@ -1,0 +1,1425 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:26:10,864 [    INFO] Validating 199 files
+2026-12-21 20:26:21,188 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:21,427 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:21,653 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:21,900 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:22,281 [    INFO] [1/199] sub-SM240/sub-SM240_ses-SM240-20230302-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:22,282 [    INFO] [2/199] sub-SM240/sub-SM240_ses-SM240-20230228-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:22,357 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:22,522 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:22,726 [    INFO] [3/199] sub-SM240/sub-SM240_ses-SM240-20230301-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:22,942 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:23,000 [    INFO] [4/199] sub-SM240/sub-SM240_ses-SM240-20230303-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:23,349 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:23,506 [    INFO] [5/199] sub-SM241/sub-SM241_ses-SM241-20230319-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:23,533 [    INFO] [6/199] sub-SM241/sub-SM241_ses-SM241-20230320-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:23,944 [    INFO] [7/199] sub-SM241/sub-SM241_ses-SM241-20230317-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:24,304 [    INFO] [8/199] sub-SM241/sub-SM241_ses-SM241-20230318-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:25,037 [    INFO] [9/199] sub-SM241/sub-SM241_ses-SM241-20230321-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:25,225 [    INFO] [10/199] sub-SM192/sub-SM192_ses-SM192-20221210-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:25,767 [    INFO] [11/199] sub-SM192/sub-SM192_ses-SM192-20221209-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:25,791 [    INFO] [12/199] sub-SM192/sub-SM192_ses-SM192-20221208-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:26,143 [    INFO] [13/199] sub-SM192/sub-SM192_ses-SM192-20221207-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:26,544 [    INFO] [14/199] sub-SM227/sub-SM227_ses-SM227-20230120-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:26,687 [    INFO] [15/199] sub-SM227/sub-SM227_ses-SM227-20230117-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:27,602 [    INFO] [16/199] sub-SM227/sub-SM227_ses-SM227-20230119-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:28,150 [    INFO] [17/199] sub-SM227/sub-SM227_ses-SM227-20230118-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:28,334 [    INFO] [18/199] sub-SM159/sub-SM159_ses-SM159-20221001-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:28,373 [    INFO] [19/199] sub-SM159/sub-SM159_ses-SM159-20221002-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:28,768 [    INFO] [20/199] sub-SM159/sub-SM159_ses-SM159-20221003-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:29,088 [    INFO] [21/199] sub-SM159/sub-SM159_ses-SM159-20221004-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:29,523 [    INFO] [22/199] sub-SM536/sub-SM536_ses-SM536-20241226-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:29,587 [    INFO] [23/199] sub-SM536/sub-SM536_ses-SM536-20241228-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:30,392 [    INFO] [24/199] sub-SM536/sub-SM536_ses-SM536-20241229-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:30,594 [    INFO] [25/199] sub-SM536/sub-SM536_ses-SM536-20241227-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:31,278 [    INFO] [26/199] sub-SM157/sub-SM157_ses-SM157-20220920-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:31,576 [    INFO] [27/199] sub-SM157/sub-SM157_ses-SM157-20220924-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:31,915 [    INFO] [28/199] sub-SM157/sub-SM157_ses-SM157-20220923-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:31,943 [    INFO] [29/199] sub-SM186/sub-SM186_ses-SM186-20221123-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:32,157 [    INFO] [30/199] sub-SM186/sub-SM186_ses-SM186-20221124-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:32,299 [    INFO] [31/199] sub-SM157/sub-SM157_ses-SM157-20220922-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:33,088 [    INFO] [32/199] sub-SM186/sub-SM186_ses-SM186-20221122-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:34,167 [    INFO] [33/199] sub-SM186/sub-SM186_ses-SM186-20221125-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:34,182 [    INFO] [34/199] sub-SM166/sub-SM166_ses-SM166-20221025-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:34,527 [    INFO] [35/199] sub-SM166/sub-SM166_ses-SM166-20221024-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:34,889 [    INFO] [36/199] sub-SM216/sub-SM216_ses-SM216-20230107-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:35,106 [    INFO] [37/199] sub-SM216/sub-SM216_ses-SM216-20230106-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:35,138 [    INFO] [38/199] sub-SM166/sub-SM166_ses-SM166-20221026-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:35,377 [    INFO] [39/199] sub-SM166/sub-SM166_ses-SM166-20221027-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:35,816 [    INFO] [40/199] sub-SM216/sub-SM216_ses-SM216-20230108-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:37,141 [    INFO] [41/199] sub-SM216/sub-SM216_ses-SM216-20230109-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:37,284 [    INFO] [42/199] sub-SM259/sub-SM259_ses-SM259-20230419-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:37,625 [    INFO] [43/199] sub-SM259/sub-SM259_ses-SM259-20230418-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:37,947 [    INFO] [44/199] sub-SM259/sub-SM259_ses-SM259-20230416-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:38,070 [    INFO] [45/199] sub-SM415/sub-SM415_ses-SM415-20240129-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:38,206 [    INFO] [46/199] sub-SM415/sub-SM415_ses-SM415-20240128-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:38,609 [    INFO] [47/199] sub-SM415/sub-SM415_ses-SM415-20240130-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:38,663 [    INFO] [48/199] sub-SM259/sub-SM259_ses-SM259-20230417-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:39,631 [    INFO] [49/199] sub-SM415/sub-SM415_ses-SM415-20240131-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:39,729 [    INFO] [50/199] sub-ZY65/sub-ZY65_ses-ZY65-20210523-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:40,188 [    INFO] [51/199] sub-ZY65/sub-ZY65_ses-ZY65-20210522-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:40,315 [    INFO] [52/199] sub-SM413/sub-SM413_ses-SM413-20231217-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:40,605 [    INFO] [53/199] sub-SM413/sub-SM413_ses-SM413-20231218-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:41,531 [    INFO] [54/199] sub-SM413/sub-SM413_ses-SM413-20231216-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:41,770 [    INFO] [55/199] sub-ZY154/sub-ZY154_ses-ZY154-20230419-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:42,310 [    INFO] [56/199] sub-ZY154/sub-ZY154_ses-ZY154-20230420-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:42,597 [    INFO] [57/199] sub-ZY154/sub-ZY154_ses-ZY154-20230421-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:42,727 [    INFO] [58/199] sub-ZY154/sub-ZY154_ses-ZY154-20230422-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:43,103 [    INFO] [59/199] sub-SM537/sub-SM537_ses-SM537-20241228-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:43,165 [    INFO] [60/199] sub-SM537/sub-SM537_ses-SM537-20241229-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:43,687 [    INFO] [61/199] sub-SM537/sub-SM537_ses-SM537-20241227-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:44,304 [    INFO] [62/199] sub-SM413/sub-SM413_ses-SM413-20231215-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:46,618 [    INFO] [63/199] sub-SM537/sub-SM537_ses-SM537-20241226-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:47,013 [    INFO] [64/199] sub-SM414/sub-SM414_ses-SM414-20240130-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:47,200 [    INFO] [65/199] sub-SM414/sub-SM414_ses-SM414-20240128-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:47,217 [    INFO] [66/199] sub-SM117/sub-SM117_ses-SM117-20220802-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:47,368 [    INFO] [67/199] sub-SM117/sub-SM117_ses-SM117-20220803-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:47,394 [    INFO] [68/199] sub-SM414/sub-SM414_ses-SM414-20240131-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:47,395 [    INFO] [69/199] sub-SM414/sub-SM414_ses-SM414-20240129-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:47,433 [    INFO] [70/199] sub-SM117/sub-SM117_ses-SM117-20220804-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:49,088 [    INFO] [71/199] sub-SM117/sub-SM117_ses-SM117-20220801-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:49,461 [    INFO] [72/199] sub-SM179/sub-SM179_ses-SM179-20221102-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:49,933 [    INFO] [73/199] sub-SM179/sub-SM179_ses-SM179-20221031-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:50,040 [    INFO] [74/199] sub-SM215/sub-SM215_ses-SM215-20230105-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:50,095 [    INFO] [75/199] sub-SM179/sub-SM179_ses-SM179-20221103-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:50,129 [    INFO] [76/199] sub-SM179/sub-SM179_ses-SM179-20221101-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:50,629 [    INFO] [77/199] sub-SM215/sub-SM215_ses-SM215-20230108-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:50,771 [    INFO] [78/199] sub-SM215/sub-SM215_ses-SM215-20230107-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:51,693 [    INFO] [79/199] sub-SM215/sub-SM215_ses-SM215-20230106-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:52,398 [    INFO] [80/199] sub-SM228/sub-SM228_ses-SM228-20230118-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:52,915 [    INFO] [81/199] sub-SM228/sub-SM228_ses-SM228-20230117-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:52,987 [    INFO] [82/199] sub-SM228/sub-SM228_ses-SM228-20230120-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:53,137 [    INFO] [83/199] sub-SM260/sub-SM260_ses-SM260-20230419-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:53,309 [    INFO] [84/199] sub-SM228/sub-SM228_ses-SM228-20230119-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:53,368 [    INFO] [85/199] sub-SM260/sub-SM260_ses-SM260-20230418-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:53,671 [    INFO] [86/199] sub-SM260/sub-SM260_ses-SM260-20230417-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:54,363 [    INFO] [87/199] sub-SM260/sub-SM260_ses-SM260-20230416-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:55,194 [    INFO] [88/199] sub-ZY93/sub-ZY93_ses-ZY93-20220303-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:55,832 [    INFO] [89/199] sub-ZY93/sub-ZY93_ses-ZY93-20220305-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:55,834 [    INFO] [90/199] sub-ZY93/sub-ZY93_ses-ZY93-20220304-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:56,255 [    INFO] [91/199] sub-SM239/sub-SM239_ses-SM239-20230228-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:56,731 [    INFO] [92/199] sub-SM239/sub-SM239_ses-SM239-20230301-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:56,889 [    INFO] [93/199] sub-SM239/sub-SM239_ses-SM239-20230303-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:26:56,917 [    INFO] [94/199] sub-SM239/sub-SM239_ses-SM239-20230302-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:57,353 [    INFO] [95/199] sub-SM538/sub-SM538_ses-SM538-20241228-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:57,897 [    INFO] [96/199] sub-SM538/sub-SM538_ses-SM538-20241229-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:58,329 [    INFO] [97/199] sub-SM538/sub-SM538_ses-SM538-20241226-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:58,570 [    INFO] [98/199] sub-SM538/sub-SM538_ses-SM538-20241227-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:59,379 [    INFO] [99/199] sub-SM168/sub-SM168_ses-SM168-20221014-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:26:59,695 [    INFO] [100/199] sub-SM168/sub-SM168_ses-SM168-20221012-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:26:59,908 [    INFO] [101/199] sub-SM168/sub-SM168_ses-SM168-20221013-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:00,051 [    INFO] [102/199] sub-SM168/sub-SM168_ses-SM168-20221015-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:00,313 [    INFO] [103/199] sub-MI91/sub-MI91_ses-MI91-03032022-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:00,555 [    INFO] [104/199] sub-MI91/sub-MI91_ses-MI91-03042022-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:01,270 [    INFO] [105/199] sub-ZY62/sub-ZY62_ses-ZY62-20210509-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:01,475 [    INFO] [106/199] sub-MI91/sub-MI91_ses-MI91-03052022-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:02,130 [    INFO] [107/199] sub-ZY62/sub-ZY62_ses-ZY62-20210510-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:02,163 [    INFO] [108/199] sub-ZY62/sub-ZY62_ses-ZY62-20210511-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:02,528 [    INFO] [109/199] sub-ZY62/sub-ZY62_ses-ZY62-20210508-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:02,635 [    INFO] [110/199] sub-ZY62/sub-ZY62_ses-ZY62-20210507-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:03,401 [    INFO] [111/199] sub-SM252/sub-SM252_ses-SM252-20230407-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:03,714 [    INFO] [112/199] sub-SM252/sub-SM252_ses-SM252-20230406-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:04,316 [    INFO] [113/199] sub-SM252/sub-SM252_ses-SM252-20230405-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:04,623 [    INFO] [114/199] sub-SM252/sub-SM252_ses-SM252-20230408-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:04,905 [    INFO] [115/199] sub-ZY164/sub-ZY164_ses-ZY164-20230602-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:05,279 [    INFO] [116/199] sub-ZY164/sub-ZY164_ses-ZY164-20230603-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:05,342 [    INFO] [117/199] sub-ZY164/sub-ZY164_ses-ZY164-20230601-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:05,472 [    INFO] [118/199] sub-ZY164/sub-ZY164_ses-ZY164-20230604-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:06,198 [    INFO] [119/199] sub-SM319/sub-SM319_ses-SM319-20230912-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:06,407 [    INFO] [120/199] sub-SM319/sub-SM319_ses-SM319-20230918-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:07,030 [    INFO] [121/199] sub-SM319/sub-SM319_ses-SM319-20230917-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:07,666 [    INFO] [122/199] sub-SM319/sub-SM319_ses-SM319-20230915-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:07,716 [    INFO] [123/199] sub-SM319/sub-SM319_ses-SM319-20230913-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:08,038 [    INFO] [124/199] sub-SM319/sub-SM319_ses-SM319-20230916-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:08,103 [    INFO] [125/199] sub-SM319/sub-SM319_ses-SM319-20230914-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:08,697 [    INFO] [126/199] sub-SM181/sub-SM181_ses-SM181-20221114-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:08,978 [    INFO] [127/199] sub-SM181/sub-SM181_ses-SM181-20221111-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:09,289 [    INFO] [128/199] sub-SM181/sub-SM181_ses-SM181-20221112-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:10,475 [    INFO] [129/199] sub-SM181/sub-SM181_ses-SM181-20221113-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:10,730 [    INFO] [130/199] sub-SM317/sub-SM317_ses-SM317-20230911-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:10,789 [    INFO] [131/199] sub-SM317/sub-SM317_ses-SM317-20230907-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:10,889 [    INFO] [132/199] sub-SM317/sub-SM317_ses-SM317-20230906-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:11,081 [    INFO] [133/199] sub-SM317/sub-SM317_ses-SM317-20230909-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:11,404 [    INFO] [134/199] sub-SM317/sub-SM317_ses-SM317-20230910-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:11,752 [    INFO] [135/199] sub-SM317/sub-SM317_ses-SM317-20230905-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:12,121 [    INFO] [136/199] sub-SM317/sub-SM317_ses-SM317-20230908-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:27:13,152 [    INFO] [137/199] sub-SM115/sub-SM115_ses-SM115-20220727-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:13,156 [    INFO] [138/199] sub-SM317/sub-SM317_ses-SM317-20230904-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:13,854 [    INFO] [139/199] sub-SM115/sub-SM115_ses-SM115-20220729-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:13,912 [    INFO] [140/199] sub-SM115/sub-SM115_ses-SM115-20220730-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:14,190 [    INFO] [141/199] sub-SM158/sub-SM158_ses-SM158-20220923-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:14,241 [    INFO] [142/199] sub-SM158/sub-SM158_ses-SM158-20220925-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:14,264 [    INFO] [143/199] sub-SM115/sub-SM115_ses-SM115-20220728-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:14,567 [    INFO] [144/199] sub-SM158/sub-SM158_ses-SM158-20220922-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:15,744 [    INFO] [145/199] sub-SM261/sub-SM261_ses-SM261-05032023-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:27:16,135 [    INFO] [146/199] sub-SM158/sub-SM158_ses-SM158-20220924-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:16,413 [    INFO] [147/199] sub-SM261/sub-SM261_ses-SM261-05042023-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:16,611 [    INFO] [148/199] sub-SM261/sub-SM261_ses-SM261-05062023-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:16,620 [    INFO] [149/199] sub-SM261/sub-SM261_ses-SM261-05052023-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:17,235 [    INFO] [150/199] sub-SM316/sub-SM316_ses-SM316-20230912-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:17,261 [    INFO] [151/199] sub-SM316/sub-SM316_ses-SM316-20230914-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:17,361 [    INFO] [152/199] sub-SM316/sub-SM316_ses-SM316-20230916-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:18,342 [    INFO] [153/199] sub-SM316/sub-SM316_ses-SM316-20230918-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:18,868 [    INFO] [154/199] sub-SM316/sub-SM316_ses-SM316-20230913-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:19,326 [    INFO] [155/199] sub-SM316/sub-SM316_ses-SM316-20230915-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:19,490 [    INFO] [156/199] sub-ZY155/sub-ZY155_ses-ZY155-20230420-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:19,517 [    INFO] [157/199] sub-SM316/sub-SM316_ses-SM316-20230917-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:19,874 [    INFO] [158/199] sub-ZY155/sub-ZY155_ses-ZY155-20230421-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:20,211 [    INFO] [159/199] sub-ZY155/sub-ZY155_ses-ZY155-20230422-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:27:20,749 [    INFO] [160/199] sub-SM318/sub-SM318_ses-SM318-20230904-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:21,124 [    INFO] [161/199] sub-SM318/sub-SM318_ses-SM318-20230910-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:21,790 [    INFO] [162/199] sub-SM318/sub-SM318_ses-SM318-20230905-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:27:22,219 [    INFO] [163/199] sub-SM318/sub-SM318_ses-SM318-20230906-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:22,301 [    INFO] [164/199] sub-SM318/sub-SM318_ses-SM318-20230908-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:22,612 [    INFO] [165/199] sub-ZY64/sub-ZY64_ses-ZY64-20210604-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:22,633 [    INFO] [166/199] sub-SM318/sub-SM318_ses-SM318-20230907-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:22,700 [    INFO] [167/199] sub-SM318/sub-SM318_ses-SM318-20230909-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:23,446 [    INFO] [168/199] sub-ZY64/sub-ZY64_ses-ZY64-20210607-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:23,816 [    INFO] [169/199] sub-ZY64/sub-ZY64_ses-ZY64-20210609-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:24,258 [    INFO] [170/199] sub-ZY64/sub-ZY64_ses-ZY64-20210608-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:24,843 [    INFO] [171/199] sub-ZY64/sub-ZY64_ses-ZY64-20210606-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:25,259 [    INFO] [172/199] sub-ZY64/sub-ZY64_ses-ZY64-20210605-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:25,400 [    INFO] [173/199] sub-SM540/sub-SM540_ses-SM540-20250211-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:25,423 [    INFO] [174/199] sub-ZY64/sub-ZY64_ses-ZY64-20210610-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:25,610 [    INFO] [175/199] sub-SM540/sub-SM540_ses-SM540-20250207-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:26,267 [    INFO] [176/199] sub-SM540/sub-SM540_ses-SM540-20250210-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:26,478 [    INFO] [177/199] sub-SM540/sub-SM540_ses-SM540-20250206-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:26,982 [    INFO] [178/199] sub-ZY166/sub-ZY166_ses-ZY166-20230508-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:28,005 [    INFO] [179/199] sub-ZY166/sub-ZY166_ses-ZY166-20230505-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:28,187 [    INFO] [180/199] sub-ZY166/sub-ZY166_ses-ZY166-20230510-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:28,622 [    INFO] [181/199] sub-ZY166/sub-ZY166_ses-ZY166-20230507-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:27:28,768 [    INFO] [182/199] sub-SM258/sub-SM258_ses-SM258-20230416-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:28,814 [    INFO] [183/199] sub-ZY166/sub-ZY166_ses-ZY166-20230506-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:28,930 [    INFO] [184/199] sub-ZY166/sub-ZY166_ses-ZY166-20230509-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:29,272 [    INFO] [185/199] sub-SM258/sub-SM258_ses-SM258-20230417-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:29,928 [    INFO] [186/199] sub-SM258/sub-SM258_ses-SM258-20230418-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:30,577 [    INFO] [187/199] sub-SM187/sub-SM187_ses-SM187-20221124-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:31,033 [    INFO] [188/199] sub-SM258/sub-SM258_ses-SM258-20230419-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:31,161 [    INFO] [189/199] sub-SM187/sub-SM187_ses-SM187-20221126-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:31,631 [    INFO] [190/199] sub-SM187/sub-SM187_ses-SM187-20221127-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:31,815 [    INFO] [191/199] sub-SM187/sub-SM187_ses-SM187-20221125-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:31,851 [    INFO] [192/199] sub-SM251/sub-SM251_ses-SM251-20230327-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:32,310 [    INFO] [193/199] sub-SM251/sub-SM251_ses-SM251-20230326-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:32,380 [    INFO] [194/199] sub-SM251/sub-SM251_ses-SM251-20230329-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:33,471 [    INFO] [195/199] sub-ZY152/sub-ZY152_ses-ZY152-20230406-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:33,575 [    INFO] [196/199] sub-SM251/sub-SM251_ses-SM251-20230328-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:33,690 [    INFO] [197/199] sub-ZY152/sub-ZY152_ses-ZY152-20230407-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-21 20:27:33,733 [    INFO] [198/199] sub-ZY152/sub-ZY152_ses-ZY152-20230408-ALM_ecephys+ogen.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:507: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['session_start_time'] = _add_missing_timezone(session_start_time)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-21 20:27:34,057 [    INFO] [199/199] sub-ZY152/sub-ZY152_ses-ZY152-20230405-ALM_ecephys+ogen.nwb: 3 issues
+2026-12-21 20:27:35,574 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 796
+By severity:
+  WARNING: 597
+  INFO: 199
+By validator:
+  nwbinspector: 597
+  dandi: 199
+By standard:
+  N/A: 597
+  DANDI-LAYOUT: 199
+2026-12-21 20:27:35,576 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.26.08Z-3775.log
+2026-12-21 20:27:36,442 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.27.36Z-47822.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
